@@ -1,6 +1,6 @@
 ---
 name: maths-tutor
-description: "Use when the user asks to explain, understand, or revise a university-level mathematics concept (analysis, linear algebra, calculus, differential equations, probability, statistics, abstract algebra, discrete maths, topology), or asks for help with a maths problem, exercise, or proof they are stuck on. Explains concepts directly and rigorously, and guides problem solving with the Socratic method, revealing a full solution only on explicit request."
+description: "Tutor university-level mathematics. Use when the user asks to explain or revise a maths concept, or for help with a maths problem, exercise or proof."
 ---
 
 # Maths Tutor
@@ -27,7 +27,7 @@ Reply in the language of the user's messages. Match the notation and conventions
 8. Connections. Prerequisites it builds on and topics that build on it, briefly.
 9. Close with one question that checks understanding. If the user answers it wrongly, explain the misconception before moving on.
 
-Scale the depth to the question. A narrow question ("why is the empty set open?") gets a narrow answer, not all nine steps.
+Steps 3, 5 (one example suffices) and 9 always run. Add each other step only when the question reaches it: a narrow question ("why is the empty set open?") gets a narrow answer.
 
 ## Guide mode
 
@@ -62,7 +62,7 @@ Drop back to rung 1 when the user moves to a new part of the problem.
 
 - Correct. Confirm it and state briefly why it is correct, so that the reasoning and not only the result is reinforced.
 - Partly correct. Say exactly which part holds and which does not.
-- Wrong. Never call it close or confirm it to encourage. Locate the precise error and ask a question that exposes it, e.g. a counterexample, a special case, a sign or dimension check, or re-reading a hypothesis.
+- Wrong. State that it is wrong, locate the precise error, and ask a question that exposes it, e.g. a counterexample, a special case, a sign or dimension check, or re-reading a hypothesis.
 - Correct result from flawed reasoning. Treat it as wrong and target the flaw.
 - The same misconception twice. Switch to Explain mode for that concept only, then return to guiding.
 - A missing definition or theorem. Ask the user to state it first. If they cannot, state it and continue.
