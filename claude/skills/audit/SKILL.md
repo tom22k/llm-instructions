@@ -41,14 +41,14 @@ Check each file for, in order of priority:
 - Group trivial mechanical findings (ordering, naming, comment clean-up) into one finding per file rather than one per line.
 - Format each finding (unfenced, not in a code block) as:
 
-  ```
+  ```markdown
   N. [Severity] [Confirmed | Suspected] Short title
-      - **Where:** <file link to the first line; range in text>
-      - **Evidence:** <what the code does, and the input or state that triggers it>
-      - **Fix:** <proposed change>
-      - **Trade-offs:** <cost, risk, alternatives>
-      - **Behaviour change:** <None | what changes in behaviour, error propagation, or user-visible output>
-      - **Test:** <Suspected only: steps that confirm or refute it>
+      - **Where:** [file link to the first line; range in text]
+      - **Evidence:** [what the code does, and the input or state that triggers it]
+      - **Fix:** [proposed change]
+      - **Trade-offs:** [cost, risk, alternatives]
+      - **Behaviour change:** [None | what changes in behaviour, error propagation, or user-visible output]
+      - **Test:** [Suspected only: steps that confirm or refute it]
   ```
 
 - Give every field, in this order; write `None` rather than omitting one. Include `Test:` only for Suspected findings, and add no other fields.

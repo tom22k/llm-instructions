@@ -33,7 +33,7 @@ Draft pull requests for the commits on the current branch. Never push, open, or 
 
 Concise, no filler, same punctuation rules as commit bodies. Omit a section only where noted.
 
-```
+```markdown
 ## Summary
 One or two sentences: what the PR achieves and why.
 

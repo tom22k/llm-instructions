@@ -45,7 +45,7 @@ Propose commits for the current uncommitted changes. Never stage, commit, or pus
 - Punctuation limited to commas, slashes, parentheses, full-stops - no em-dashes or colons.
 - Example:
 
-  ```
+  ```plaintext
   refactor(core/parser): harden input parsing against empty documents
 
   - Extract magic numbers into named constants for readability
