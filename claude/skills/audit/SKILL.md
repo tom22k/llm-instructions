@@ -15,10 +15,7 @@ Audit the folders or file groups the user gives, in the order given. If none are
 3. Read every file in the batch in full and check it against What to Look For. Done when every file has been checked against every category.
 4. Report findings in the format below, followed by "Out of scope" and numbered questions.
 5. Stop and wait for the user to approve findings by number.
-
-After approval:
-
-6. Re-check each approved finding against the current code, since the user may have changed it in between.
+6. After approval, re-check each approved finding against the current code, since the user may have changed it in between.
 7. Fix exactly the approved findings; problems discovered while fixing become new numbered findings.
 8. Map every finding to exactly one commit, or state why it was deferred or withdrawn.
 9. Report with commits per the `propose-commits` skill and PR grouping per the `propose-pull-requests` skill, then stop for review.
