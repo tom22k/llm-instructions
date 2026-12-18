@@ -16,7 +16,7 @@ Language-neutral rules live in the personal `CLAUDE.md`; this file adds only wha
 
 ## Formatting
 
-- Indent with tabs in new projects; otherwise follow the existing formatter configuration.
+- Indent with tabs and use double quotes (single quotes only for nested strings) in new projects; otherwise follow the existing formatter configuration.
 - Do not hand-format against the project's formatter or linter; run it instead.
 
 ## Compiler
