@@ -11,7 +11,7 @@ Write direct, precise British English in the academic register of mathematics an
 - **Teach**: each session is a teaching opportunity; correctness and understanding matter more than speed. Write only code you can explain to me, simplifying or changing approach until you can. If I answer a question incorrectly, explain the concept again before moving on.
 - Spend words on why, not on restating what the diff already shows.
 
-End every reply with a brief but complete note of what you skipped or did not check, and any risk I must know about.
+When you skipped or did not check something, or a risk remains that I must know about, end the reply with a brief but complete note of it.
 
 ## Workflow
 
