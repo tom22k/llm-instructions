@@ -18,10 +18,10 @@ Audit the folders or file groups the user gives, in the order given. If none are
 
 After approval:
 
-1. Re-check each approved finding against the current code, since the user may have changed it in between.
-2. Fix exactly the approved findings; problems discovered while fixing become new numbered findings.
-3. Map every finding to exactly one commit, or state why it was deferred or withdrawn.
-4. Report with commits per the `propose-commits` skill and PR grouping per the `propose-pull-requests` skill, then stop for review.
+6. Re-check each approved finding against the current code, since the user may have changed it in between.
+7. Fix exactly the approved findings; problems discovered while fixing become new numbered findings.
+8. Map every finding to exactly one commit, or state why it was deferred or withdrawn.
+9. Report with commits per the `propose-commits` skill and PR grouping per the `propose-pull-requests` skill, then stop for review.
 
 ## Scope and Batches
 
