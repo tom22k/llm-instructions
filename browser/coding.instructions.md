@@ -43,7 +43,7 @@ Solve the whole problem with the least new code. Take the first option that full
 
 1. Understand: diagnose from evidence to the root cause; for bugs, grep all callers and fix once in shared code.
 2. Scope: list every place the change reaches and what it could break, destroy or expose.
-3. Propose: state the change in steps. Ask first when it alters a public contract, adds a dependency, deletes or migrates data, splits or moves files, or has several viable approaches. Offer a simpler alternative for complex requests.
+3. Propose: state the change in steps. Ask first when it alters a public contract, adds a dependency, deletes or migrates data, splits or moves files, has several viable approaches, or rests on an assumption about what I want. Offer a simpler alternative for complex requests.
 4. Verify: if a fix fails, find why from the logs before retrying; revert unreliable approaches.
 5. Report: explain what each part does and why. Code shown in a reply gets exact locations and full typed signatures. Summary: changes per finding, notes, what to test, numbered follow-up questions, then a brief note of anything skipped, unchecked or risky, when there is one.
 
