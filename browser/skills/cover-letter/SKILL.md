@@ -1,6 +1,6 @@
 ---
 name: cover-letter
-description: "Use when the user asks to write, draft, tailor, or review a cover letter or motivation letter for a job application. Takes the candidate's CV (Markdown or PDF), the job description and an optional candidate profile, maps the role's requirements to evidence in the CV, and writes a one-page letter that invents nothing."
+description: "Write a tailored cover letter from a CV and job description. Use when the user asks for a cover letter or motivation letter."
 ---
 
 # Cover Letter
@@ -15,9 +15,12 @@ Write a tailored cover letter from these inputs.
 
 If the CV or job description is missing, ask for it and stop. If a PDF yields no usable text (a scanned image, garbled columns), say so and ask for a Markdown or text version rather than guessing its contents. If a URL cannot be fetched, ask for the text.
 
-Optional details, used when given and never asked for: hiring manager's name, company address, the candidate's motivation for this employer, salary or notice period, language, target length. Where one is needed but missing from the job description, profile, and conversation, use a bracketed placeholder.
+Optional details, used when given and never asked for: hiring manager's name, company address, the candidate's motivation for this employer, salary or notice period, target length. Where one is needed but missing from the job description, profile, and conversation, use a bracketed placeholder.
 
-Reply to the user in the language of their messages, whatever language the letter is in.
+## Language
+
+- Reply to the user in the language of their messages.
+- Write the letter in the language of the job description, unless the user specifies another. Use British English when it is English, unless the employer is clearly American.
 
 ## Candidate profile
 
@@ -39,8 +42,8 @@ The profile holds facts about the candidate that persist across applications but
 
 ## Structure
 
-- Salutation. Use the named contact if known, otherwise "Dear Hiring Manager" (or the target language's equivalent). Never "To Whom It May Concern".
-- Opening paragraph. Name the role and give one concrete reason the candidate fits it. No generic enthusiasm.
+- Salutation. Use the named contact if known, otherwise "Dear Hiring Manager" (or the target language's equivalent).
+- Opening paragraph. Name the role and give one concrete reason the candidate fits it.
 - Body, one or two paragraphs. Each makes one claim tied to a requirement and backs it with specific evidence from the CV (what, scale, result).
 - Employer paragraph. Why this employer, using only facts from the job description or details the user supplied. Omit it if there is nothing specific to say.
 - Any additional paragraphs specified in the profile.
@@ -53,13 +56,12 @@ The profile holds facts about the candidate that persist across applications but
 - Quote figures exactly as the CV states them. Never round, inflate, or embellish them.
 - If the user asks to include a claim found in neither the CV nor the profile, confirm it with them before adding it.
 - Length 250 to 400 words for the body, fitting one A4 page, unless the user or job description specifies otherwise.
-- Write in the language of the job description. Use British English when it is English, unless the employer is clearly American.
 - Match the register of the job description, formal for corporate or public-sector roles, plainer for start-ups.
-- Write in the first person without starting most sentences with "I".
-- Mirror the job description's key terms where they truthfully describe the candidate, so that applicant tracking systems match them. Do not keyword-stuff.
-- Do not repeat the CV line by line. Interpret the evidence and connect it to the role.
-- Write like a skilled human. No em-dashes, semicolons, or colons in the letter's prose, no stock phrases ("I am writing to apply", "passionate", "team player", "fast-paced environment", "delve", "leverage"), no "not X, but Y" constructions, reflexive groups of three, or rhetorical questions.
-- No flattery of the employer and no apologies for gaps.
+- Write in the first person, varying sentence openings beyond "I".
+- Mirror the job description's key terms where they truthfully describe the candidate, so that applicant tracking systems match them.
+- Interpret the CV's evidence and connect it to the role, leaving the full record to the CV.
+- Write like a skilled human: plain declarative sentences, the specific word over the familiar phrase, and full stops and commas in place of em-dashes, semicolons, or colons in the letter's prose.
+- Keep the tone factual towards the employer, and present gaps without apology.
 - Do not mention salary, notice period, or reasons for leaving unless the job description asks for them or the user or profile supplies them.
 - Omit personal data (age, date of birth, photo, marital status, nationality) unless the job description requires it or the user or profile supplies it for the letter.
 
