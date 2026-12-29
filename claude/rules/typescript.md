@@ -9,7 +9,7 @@ Language-neutral rules live in the personal `CLAUDE.md`; this file adds only wha
 
 ## Runtime
 
-- Where the project runs on Bun, use its built-in APIs before adding a package: `Bun.serve` with `routes`, `Bun.file`/`Bun.write`, `Bun.spawn`, `Bun.password`, Bun `SQL`/`bun:sqlite`, and `bun test`.
+- Where the project runs on Bun, use its built-in APIs before adding a package: `Bun.serve` with `routes`, `Bun.file`/`Bun.write`, `Bun.spawn`, `Bun.password`, Bun `SQL`/`bun:sqlite`, `bun fmt`, `bun lint`, and `bun test`.
 - Use `bun install`, `bun run` and `bunx`; do not mix in `npm`, `yarn` or `pnpm` commands or lockfiles.
 - ES modules only; use `import type` for type-only imports.
 - Read environment variables once at startup into a typed, validated config object; never read `process.env`/`Bun.env` deep inside logic.
@@ -31,6 +31,15 @@ Language-neutral rules live in the personal `CLAUDE.md`; this file adds only wha
 - Model variants as discriminated unions with a literal `kind`/`type` field; prefer `as const` objects or string-literal unions over `enum`.
 - Prefer `readonly` properties and `ReadonlyArray`/`readonly T[]` for data that should not change.
 - Annotate return types of exported functions; let local inference work elsewhere.
+
+## Idioms
+
+Write the forms SonarJS and the linter accept first time:
+
+- `replaceAll` with a string for literal replacements; `String.raw` for strings containing `\`.
+- A named `const` or an early-return helper for each branch of what would be a nested ternary or nested template literal.
+- A `while` loop when the stop condition tests something other than the counter.
+- Plain string code (`Array.from`, `charAt`, a trimming loop) where a regex would need control characters or a backtracking end-anchored repeat such as `/[. ]+$/`.
 
 ## Async
 
