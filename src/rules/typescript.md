@@ -32,6 +32,15 @@ Language-neutral rules live in the personal `{{mainFile}}`; this file adds only 
 - Prefer `readonly` properties and `ReadonlyArray`/`readonly T[]` for data that should not change.
 - Annotate return types of exported functions; let local inference work elsewhere.
 
+## Idioms
+
+Write the forms SonarJS and the linter accept first time:
+
+- `replaceAll` with a string for literal replacements; `String.raw` for strings containing `\`.
+- A named `const` or an early-return helper for each branch of what would be a nested ternary or nested template literal.
+- A `while` loop when the stop condition tests something other than the counter.
+- Plain string code (`Array.from`, `charAt`, a trimming loop) where a regex would need control characters or a backtracking end-anchored repeat such as `/[. ]+$/`.
+
 ## Async
 
 - Every promise is awaited, returned, or explicitly handed to an error handler; never leave one floating.
