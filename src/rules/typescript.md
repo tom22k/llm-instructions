@@ -9,7 +9,7 @@ Language-neutral rules live in the personal `{{mainFile}}`; this file adds only 
 
 ## Runtime
 
-- Where the project runs on Bun, use its built-in APIs before adding a package: `Bun.serve` with `routes`, `Bun.file`/`Bun.write`, `Bun.spawn`, `Bun.password`, Bun `SQL`/`bun:sqlite`, and `bun test`.
+- Where the project runs on Bun, use its built-in APIs before adding a package: `Bun.serve` with `routes`, `Bun.file`/`Bun.write`, `Bun.spawn`, `Bun.password`, Bun `SQL`/`bun:sqlite`, `bun fmt`, `bun lint`, and `bun test`.
 - Use `bun install`, `bun run` and `bunx`; do not mix in `npm`, `yarn` or `pnpm` commands or lockfiles.
 - ES modules only; use `import type` for type-only imports.
 - Read environment variables once at startup into a typed, validated config object; never read `process.env`/`Bun.env` deep inside logic.
